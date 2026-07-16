@@ -1,0 +1,7 @@
+2026-07-14 20:26:46.571 [info] Started local extension host with pid 31026.
+2026-07-14 20:26:46.911 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-14 20:26:46.982 [error] Ignoring python.analysis.indexing.followSymlinkedFolders as python.analysis.indexing is true
+2026-07-14 20:26:47.593 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-07-14 20:26:47.800 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-07-14 20:26:49.229 [info] [perf] Render performance baseline is 20ms
+2026-07-14 20:26:52.594 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
