@@ -1,5 +1,0 @@
-2026-07-14 20:26:45.726 [info] StorageMainService: creating application shared storage
-2026-07-14 20:26:45.766 [info] [shared storage] Creating shared storage database at '/home/Ben/.vscode-shared/sharedStorage/state.vscdb' (wasCreated: false)
-2026-07-14 20:26:45.767 [info] [shared storage] Initializing fallback application storage (path: /home/Ben/.config/Code/User/globalStorage/state.vscdb)
-2026-07-14 20:26:45.785 [info] [shared storage] Fallback application storage initialized with 103 items
-2026-07-14 20:26:45.786 [info] update#setState idle
