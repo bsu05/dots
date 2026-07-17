@@ -1,0 +1,17 @@
+mozilla/
+spotify/
+dconf/
+pulse/
+session/
+mirage/
+.cahce/
+*.swp
+*.swo
+zen/
+matplotlib/
+Code/
+.git/
+gtk-3.0/
+mimeapps.list/
+pavucontrol.ini/
+trashrc/
