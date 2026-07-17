@@ -4,7 +4,7 @@ dconf/
 pulse/
 session/
 mirage/
-.cahce/
+.cache/
 *.swp
 *.swo
 zen/
